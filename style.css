@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+nav{
+    margin-left: 100px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+nav ul{
+    display: flex;
+    gap: 45px;
+    margin-right: 20px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: larger;
+}
+nav a:hover{
+    color: rgb(41, 50, 179);
+    text-decoration: underline;
+}
+#home{
+    margin-left: 100px;
+    margin-top: 200px;
+    position: relative;
+}
+.home-contents{
+    width: 35%;
+}
+.home-contents h1{
+    font-family: "Parisienne", cursive;
+    font-size: 72px;
+    margin-bottom: 15px;
+
+}
+.home-contents p{
+    font-weight: bold;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+.home-contents a{
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.home-images{
+    width: 60%;
+    position: absolute;
+    height: 75vh;
+    right: 0px;
+    top: -150px;
+}
+.groupimg{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: left 3s,top 3s;
+}
+.home-images:hover #shapeimg{
+    top: -100px;
+
+}
+.home-images:hover #girlimg{
+    left: 100px;
+}
+#about{
+    margin-top: 450px;
+    margin-left: 100px;
+}
+.mainhead{
+    text-align: center;
+}
+.subhead{
+    text-align: center;
+    color: green;
+}
+.about-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 80px;
+    align-items: center;
+}
+.about-image img{
+    width: 75%;
+}
+.about-contents p{
+    font-weight: bolder;
+    line-height: 1.5;
+    text-align: left;
+}
+.about-contents ul{
+    list-style: none;
+    margin-top: 10px;
+    
+
+}
+.about-contents li{
+    font-weight: bold;
+    margin-top: 7px;
+}
+.skills-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+#skills{
+    margin-top:10px ;
+    margin-left: 100px;
+}
+
+.html-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.base-bar{
+    background-color: black;
+    height: 8px;
+    width: 100%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+@keyframes button{
+    from{background-color: black;color: white; width: 0%;}
+    to{background-color: white;color:black; width: 100%;}
+}
+#button:hover{
+    animation: button 5s;
+}
+@keyframes chart1{
+    from{ background-color: orange; width: 0%;}
+    to {background-color: orange; width: 86%;}
+
+
+}
+@keyframes chart2{
+    from{ background-color: orange; width: 0%;}
+    to {background-color: orange; width: 82%;}
+
+
+}
+@keyframes chart3{
+    from{ background-color: orange; width: 0%;}
+    to {background-color: orange; width: 79%;}
+
+
+}
+@keyframes chart4{
+    from{ background-color: orange; width: 0%;}
+    to {background-color: orange; width: 85%;}
+
+
+}
+.html-bar{
+ animation: chart1 10s;
+}
+.css-bar{
+    animation: chart2 10s;
+}
+.js-bar{
+    animation: chart3 10s;
+}
+.react-bar{
+    animation: chart4 10s;
+}
+.html-bar{
+    background-color: orange;
+    height: 8px;
+    width: 86%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+
+}
+
+.css-chart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    position: relative;
+}
+
+.css-bar{
+    background-color: orange;
+    height: 8px;
+    width: 82%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.js-chart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    position: relative;
+}
+.js-bar{
+background-color: orange;
+    height: 8px;
+    width: 79%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.react-chart{
+     display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    position: relative;
+}
+.react-bar{
+    background-color: orange;
+    height: 8px;
+    width: 85%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+
+}
+#contact{
+    margin-top: 10px;
+    margin-left: 100px;
+}
+.parent-conatiner{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+
+}
+.icon-container a{
+    font-size:40px ;
+    color: black;
+
+}
+.icon-container{
+    padding: 15px;
+    border-radius: 50%;
+}
+.icon-container:hover{
+    background-image: linear-gradient(to bottom,red,yellow);
+     /* animation: myanimation 4s; */
+
+}
+@keyframes myanimation{
+    0%{
+        transform: rotate(35deg);
+    }
+    25%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+}
+
+.icon-container:hover a{
+    color: white;
+}
+.icon-container i:hover {
+    color: white;
+     animation: myanimation 4s;
+   
+}
+footer{
+    margin-top: 25px;
+    margin-left: 100px;
+}
+footer p{
+    text-align: center;
+    font-weight: bold;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    
+}
+::-webkit-scrollbar-thumb{
+    width: 10px;
+    background-color: orange;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: azure;
+}
